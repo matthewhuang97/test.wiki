@@ -1,0 +1,1 @@
+hello this is about components and scenegraph
